@@ -12,7 +12,7 @@
     "diesel": 2.179,
     "e5": 1.999,
     "e10": 1.939,
-    "isOpen": true,
+    "isOpen": false,
     "houseNumber": "1",
     "postCode": 63128
   },
@@ -22,7 +22,7 @@
     "51d4b4bf-a095-1aa0-e100-80009459e03a": 2.179,
     "eed1deb9-4bc7-426f-a7f3-5015e63b7be8": 2.219,
     "1a9098bb-6078-4dc7-9da8-9120e82866ec": 2.219,
-    "beb0204b-ece4-41fc-b8c5-0a66f1f8dcca": 2.349
+    "beb0204b-ece4-41fc-b8c5-0a66f1f8dcca": 2.319
   },
-  "last_check_unix": 1798827184
+  "last_check_unix": 1798846485
 }
